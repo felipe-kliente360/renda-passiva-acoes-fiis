@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T11:09:33.593028+00:00",
+    "generated_at": "2026-12-05T03:43:47.261360+00:00",
     "count": 35,
     "unavailable": [
       "CPLE6"
@@ -12,7 +12,7 @@
       "ticker": "PETR4",
       "tipo": "acoe",
       "nome": "Petrobras PN",
-      "current_price": 41.39,
+      "current_price": 41.78,
       "as_of": "2026-12-03",
       "pvp": null,
       "annual_avg_price": {
@@ -37,7 +37,7 @@
       "ticker": "VALE3",
       "tipo": "acoe",
       "nome": "Vale ON",
-      "current_price": 57.75,
+      "current_price": 58.4,
       "as_of": "2026-12-03",
       "pvp": null,
       "annual_avg_price": {
@@ -62,7 +62,7 @@
       "ticker": "ITUB4",
       "tipo": "acoe",
       "nome": "Itaú Unibanco PN",
-      "current_price": 40.65,
+      "current_price": 40.81,
       "as_of": "2026-12-03",
       "pvp": null,
       "annual_avg_price": {
@@ -87,7 +87,7 @@
       "ticker": "BBDC4",
       "tipo": "acoe",
       "nome": "Bradesco PN",
-      "current_price": 14.550000190734863,
+      "current_price": NaN,
       "as_of": "2026-12-03",
       "pvp": null,
       "annual_avg_price": {
@@ -112,7 +112,7 @@
       "ticker": "B3SA3",
       "tipo": "acoe",
       "nome": "B3 ON",
-      "current_price": 15.920000076293945,
+      "current_price": NaN,
       "as_of": "2026-12-03",
       "pvp": null,
       "annual_avg_price": {
@@ -137,7 +137,7 @@
       "ticker": "BBAS3",
       "tipo": "acoe",
       "nome": "Banco do Brasil ON",
-      "current_price": 15.630000114440918,
+      "current_price": NaN,
       "as_of": "2026-12-03",
       "pvp": null,
       "annual_avg_price": {
@@ -162,7 +162,7 @@
       "ticker": "ABEV3",
       "tipo": "acoe",
       "nome": "Ambev ON",
-      "current_price": 15.970000267028809,
+      "current_price": NaN,
       "as_of": "2026-12-03",
       "pvp": null,
       "annual_avg_price": {
@@ -187,7 +187,7 @@
       "ticker": "ITSA4",
       "tipo": "acoe",
       "nome": "Itaúsa PN",
-      "current_price": 13.390000343322754,
+      "current_price": NaN,
       "as_of": "2026-12-03",
       "pvp": null,
       "annual_avg_price": {
@@ -212,7 +212,7 @@
       "ticker": "TAEE11",
       "tipo": "acoe",
       "nome": "Taesa",
-      "current_price": 39.68000030517578,
+      "current_price": NaN,
       "as_of": "2026-12-03",
       "pvp": null,
       "annual_avg_price": {
@@ -237,7 +237,7 @@
       "ticker": "EGIE3",
       "tipo": "acoe",
       "nome": "Engie Brasil",
-      "current_price": 25.950000762939453,
+      "current_price": NaN,
       "as_of": "2026-12-03",
       "pvp": null,
       "annual_avg_price": {
@@ -262,7 +262,7 @@
       "ticker": "VIVT3",
       "tipo": "acoe",
       "nome": "Telefônica/Vivo",
-      "current_price": 34.7599983215332,
+      "current_price": NaN,
       "as_of": "2026-12-03",
       "pvp": null,
       "annual_avg_price": {
@@ -287,7 +287,7 @@
       "ticker": "BBSE3",
       "tipo": "acoe",
       "nome": "BB Seguridade",
-      "current_price": 35.849998474121094,
+      "current_price": NaN,
       "as_of": "2026-12-03",
       "pvp": null,
       "annual_avg_price": {
@@ -312,7 +312,7 @@
       "ticker": "CXSE3",
       "tipo": "acoe",
       "nome": "Caixa Seguridade",
-      "current_price": 18.799999237060547,
+      "current_price": NaN,
       "as_of": "2026-12-03",
       "pvp": null,
       "annual_avg_price": {
@@ -332,7 +332,7 @@
       "ticker": "KLBN11",
       "tipo": "acoe",
       "nome": "Klabin",
-      "current_price": 15.829999923706055,
+      "current_price": NaN,
       "as_of": "2026-12-03",
       "pvp": null,
       "annual_avg_price": {
@@ -357,7 +357,7 @@
       "ticker": "SAPR11",
       "tipo": "acoe",
       "nome": "Sanepar",
-      "current_price": 35.06999969482422,
+      "current_price": NaN,
       "as_of": "2026-12-03",
       "pvp": null,
       "annual_avg_price": {
@@ -381,7 +381,7 @@
       "ticker": "SBSP3",
       "tipo": "acoe",
       "nome": "Sabesp",
-      "current_price": 28.719999313354492,
+      "current_price": NaN,
       "as_of": "2026-12-03",
       "pvp": null,
       "annual_avg_price": {
@@ -406,7 +406,7 @@
       "ticker": "CMIG4",
       "tipo": "acoe",
       "nome": "Cemig PN",
-      "current_price": 11.140000343322754,
+      "current_price": NaN,
       "as_of": "2026-12-03",
       "pvp": null,
       "annual_avg_price": {
@@ -431,7 +431,7 @@
       "ticker": "GGBR4",
       "tipo": "acoe",
       "nome": "Gerdau PN",
-      "current_price": 25.149999618530273,
+      "current_price": NaN,
       "as_of": "2026-12-03",
       "pvp": null,
       "annual_avg_price": {
@@ -456,7 +456,7 @@
       "ticker": "CPFE3",
       "tipo": "acoe",
       "nome": "CPFL Energia",
-      "current_price": 43.2400016784668,
+      "current_price": NaN,
       "as_of": "2026-12-03",
       "pvp": null,
       "annual_avg_price": {
@@ -481,9 +481,9 @@
       "ticker": "MXRF11",
       "tipo": "fii",
       "nome": "Maxi Renda",
-      "current_price": 8.800000190734863,
+      "current_price": NaN,
       "as_of": "2026-12-03",
-      "pvp": 0.9389570375665887,
+      "pvp": null,
       "annual_avg_price": {
         "2016": 8.657820300052041,
         "2017": 9.358725420133336,
@@ -506,9 +506,9 @@
       "ticker": "HGLG11",
       "tipo": "fii",
       "nome": "Pátria Log (ex-CSHG)",
-      "current_price": 142.99000549316406,
+      "current_price": NaN,
       "as_of": "2026-12-03",
-      "pvp": 0.8613666298791507,
+      "pvp": null,
       "annual_avg_price": {
         "2016": 107.73812384354441,
         "2017": 123.73271809975932,
@@ -531,9 +531,9 @@
       "ticker": "KNCR11",
       "tipo": "fii",
       "nome": "Kinea Rendimentos",
-      "current_price": 102.16000366210938,
+      "current_price": NaN,
       "as_of": "2026-12-03",
-      "pvp": 0.9978396747331891,
+      "pvp": null,
       "annual_avg_price": {
         "2016": 114.78631551642167,
         "2017": 105.48921269694651,
@@ -556,9 +556,9 @@
       "ticker": "KNRI11",
       "tipo": "fii",
       "nome": "Kinea Renda Imob.",
-      "current_price": 147.50999450683594,
+      "current_price": NaN,
       "as_of": "2026-12-03",
-      "pvp": 0.9041519901549406,
+      "pvp": null,
       "annual_avg_price": {
         "2016": 141.0494738127056,
         "2017": 154.84874028483713,
@@ -581,9 +581,9 @@
       "ticker": "XPML11",
       "tipo": "fii",
       "nome": "XP Malls",
-      "current_price": 89.05999755859375,
+      "current_price": NaN,
       "as_of": "2026-12-03",
-      "pvp": 0.8088100610833586,
+      "pvp": null,
       "annual_avg_price": {
         "2020": 106.65258863755874,
         "2021": 101.7576397112024,
@@ -602,9 +602,9 @@
       "ticker": "HGRU11",
       "tipo": "fii",
       "nome": "Pátria Renda Urbana",
-      "current_price": 113.11000061035156,
+      "current_price": NaN,
       "as_of": "2026-12-03",
-      "pvp": 0.8774893938404645,
+      "pvp": null,
       "annual_avg_price": {
         "2018": 102.73682689666748,
         "2019": 113.79246956520235,
@@ -625,9 +625,9 @@
       "ticker": "VISC11",
       "tipo": "fii",
       "nome": "Vinci Shopping Centers",
-      "current_price": 99.0999984741211,
+      "current_price": NaN,
       "as_of": "2026-12-03",
-      "pvp": 0.8556135223367357,
+      "pvp": null,
       "annual_avg_price": {
         "2017": 100.64517690969068,
         "2018": 104.28473613708,
@@ -649,9 +649,9 @@
       "ticker": "BTLG11",
       "tipo": "fii",
       "nome": "BTG Logística",
-      "current_price": 96.36000061035156,
+      "current_price": NaN,
       "as_of": "2026-12-03",
-      "pvp": 0.9410515177395345,
+      "pvp": null,
       "annual_avg_price": {
         "2016": 53.997216877184414,
         "2017": 68.19261101850374,
@@ -674,9 +674,9 @@
       "ticker": "GGRC11",
       "tipo": "fii",
       "nome": "Zagros Renda Imob.",
-      "current_price": 8.09000015258789,
+      "current_price": NaN,
       "as_of": "2026-12-03",
-      "pvp": 0.7333217975430382,
+      "pvp": null,
       "annual_avg_price": {
         "2017": 11.883335860570272,
         "2018": 12.588428528328253,
@@ -698,9 +698,9 @@
       "ticker": "GARE11",
       "tipo": "fii",
       "nome": "Guardian Logística",
-      "current_price": 7.940000057220459,
+      "current_price": NaN,
       "as_of": "2026-12-03",
-      "pvp": 0.8564792921965066,
+      "pvp": null,
       "annual_avg_price": {
         "2024": 8.990438454426252,
         "2025": 8.72731997871399,
@@ -715,9 +715,9 @@
       "ticker": "CPTS11",
       "tipo": "fii",
       "nome": "Capitânia Securities II",
-      "current_price": 6.920000076293945,
+      "current_price": NaN,
       "as_of": "2026-12-03",
-      "pvp": 0.7871909111181781,
+      "pvp": null,
       "annual_avg_price": {
         "2017": 9.769572114944458,
         "2018": 9.834081172943115,
@@ -739,9 +739,9 @@
       "ticker": "KNSC11",
       "tipo": "fii",
       "nome": "Kinea Securities",
-      "current_price": 8.350000381469727,
+      "current_price": NaN,
       "as_of": "2026-12-03",
-      "pvp": 0.952982975412561,
+      "pvp": null,
       "annual_avg_price": {
         "2022": 9.00301843634399,
         "2023": 8.789955665988307,
@@ -758,9 +758,9 @@
       "ticker": "VGIR11",
       "tipo": "fii",
       "nome": "Valora CRI CDI",
-      "current_price": 8.449999809265137,
+      "current_price": NaN,
       "as_of": "2026-12-03",
-      "pvp": 0.8625634988909309,
+      "pvp": null,
       "annual_avg_price": {
         "2018": 9.94692210590138,
         "2019": 10.216491645382296,
@@ -781,9 +781,9 @@
       "ticker": "VGHF11",
       "tipo": "fii",
       "nome": "Valora Hedge",
-      "current_price": 3.990000009536743,
+      "current_price": NaN,
       "as_of": "2026-12-03",
-      "pvp": 0.47655823309128914,
+      "pvp": null,
       "annual_avg_price": {
         "2024": 8.593451339586647,
         "2025": 7.477199991226196,
@@ -798,9 +798,9 @@
       "ticker": "SNEL11",
       "tipo": "fii",
       "nome": "Suno Energias Limpas",
-      "current_price": 6.920000076293945,
+      "current_price": NaN,
       "as_of": "2026-12-03",
-      "pvp": 0.8666213780515917,
+      "pvp": null,
       "annual_avg_price": {
         "2023": 8.04213318824768,
         "2024": 8.979042668741538,
@@ -816,9 +816,9 @@
       "ticker": "JSAF11",
       "tipo": "fii",
       "nome": "JS Ativos Financeiros",
-      "current_price": 6.460000038146973,
+      "current_price": NaN,
       "as_of": "2026-12-03",
-      "pvp": 0.6958982774075594,
+      "pvp": null,
       "annual_avg_price": {
         "2022": 8.36367138299075,
         "2023": 8.925145266517516,
